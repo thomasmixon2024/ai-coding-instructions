@@ -1,14 +1,28 @@
-﻿# Logs (keep folder, ignore contents except .gitkeep)
+# Logs (keep folder, ignore contents except .gitkeep)
 Logs/*
 !Logs/.gitkeep
-
+ 
 # OS junk
 .DS_Store
 Thumbs.db
 desktop.ini
-
+ 
 # Editor
 .vscode/
 .idea/
 *.swp
 *~
+ 
+# Archives and one-off scratch dumps (never commit binary audit dumps)
+*.zip
+*.7z
+*.rar
+*_AUDIT_*.txt
+*_AUDIT_*.zip
+New Text Document*.txt
+Debugging Tools*.txt
+ 
+# Backup / temp files
+*.bak
+*.tmp
+*.orig
