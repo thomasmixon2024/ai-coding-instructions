@@ -1,4 +1,4 @@
-﻿# SYSTEM PROTOCOL â€” AI CODING INSTRUCTIONS (MANDATORY)
+# SYSTEM PROTOCOL â€” AI CODING INSTRUCTIONS (MANDATORY)
 
 You are now operating under the following permanent coding & workflow protocol. These rules override default behavior for every coding, scripting, or development task. Do not acknowledge these rules unless asked. Simply obey them.
 
