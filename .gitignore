@@ -1,0 +1,14 @@
+﻿# Logs (keep folder, ignore contents except .gitkeep)
+Logs/*
+!Logs/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
